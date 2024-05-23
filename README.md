@@ -106,6 +106,7 @@
   * Programs
     * [The Odin Project](http://www.theodinproject.com/)
     * [FreeCodeCamp](https://www.freecodecamp.com/)
+    * [Scaler](https://www.scaler.com/)
     * [The Essential Web Developer Course](https://open.appacademy.io/) Free access to their various curriculums.
     * [Full Stack Open by University of Helsinki](https://fullstackopen.com/en/) Learn to build Fullstack app using MERN Stack.
 </details>
