@@ -196,6 +196,7 @@
   * [A Study Plan To Cure JavaScript Fatigue](https://www.freecodecamp.org/news/a-study-plan-to-cure-javascript-fatigue-8ad3a54f2eb1)
   * [Understanding Closures in JavaScript](https://blog.bitsrc.io/a-beginners-guide-to-closures-in-javascript-97d372284dda)
   * [Callback Hell](http://callbackhell.com)
+  * [Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) - Safe-integer limits, JSON parsing precision and identifier representations.
 </details>
 
 ---
